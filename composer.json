@@ -15,17 +15,17 @@
         "guzzlehttp/guzzle": "^7.8",
         "guzzlehttp/psr7": "*",
         "smartassert/api-client": "^38.1",
-        "symfony/console": "8.1.*",
-        "symfony/dotenv": "8.1.*",
+        "symfony/console": "8.2.*",
+        "symfony/dotenv": "8.2.*",
         "symfony/flex": "^2",
-        "symfony/framework-bundle": "8.1.*",
+        "symfony/framework-bundle": "8.2.*",
         "symfony/monolog-bundle": "^4.0",
-        "symfony/psr-http-message-bridge": "8.1.*",
-        "symfony/runtime": "8.1.*",
-        "symfony/security-bundle": "8.1.*",
-        "symfony/twig-bundle": "8.1.*",
-        "symfony/uid": "8.1.*",
-        "symfony/yaml": "8.1.*"
+        "symfony/psr-http-message-bridge": "8.2.*",
+        "symfony/runtime": "8.2.*",
+        "symfony/security-bundle": "8.2.*",
+        "symfony/twig-bundle": "8.2.*",
+        "symfony/uid": "8.2.*",
+        "symfony/yaml": "8.2.*"
     },
     "require-dev": {
         "ext-pdo": "*",
@@ -38,9 +38,9 @@
         "phpunit/phpunit": "^13",
         "smartassert/symfony-test-client": "^3.0",
         "squizlabs/php_codesniffer": "^4.0",
-        "symfony/css-selector": "8.1.*",
+        "symfony/css-selector": "8.2.*",
         "symfony/maker-bundle": "^1.51",
-        "symfony/phpunit-bridge": "8.1.*"
+        "symfony/phpunit-bridge": "8.2.*"
     },
     "config": {
         "allow-plugins": {
@@ -168,7 +168,7 @@
     "extra": {
         "symfony": {
             "allow-contrib": false,
-            "require": "8.1.*"
+            "require": "8.2.*"
         }
     }
 }
