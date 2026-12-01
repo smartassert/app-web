@@ -127,11 +127,13 @@
             "@users-create-user"
         ],
         "sources-setup": [
-            "docker compose -f ./tests/build/docker-compose.yml exec -T sources-service php bin/console doctrine:database:create --if-not-exists",
-            "docker compose -f ./tests/build/docker-compose.yml exec -T sources-service php bin/console doctrine:migrations:migrate --no-interaction --allow-no-migration"
+            "docker compose -f tests/build/docker-compose.yml exec -T sources-service php bin/console doctrine:database:create --if-not-exists",
+            "docker compose -f tests/build/docker-compose.yml exec -T sources-service php bin/console messenger:setup-transports",
+            "docker compose -f tests/build/docker-compose.yml exec -T sources-service php bin/console doctrine:migrations:migrate --no-interaction --allow-no-migration"
         ],
         "results-setup": [
             "docker compose -f tests/build/docker-compose.yml exec -T results-service php bin/console doctrine:database:create --if-not-exists",
+            "docker compose -f tests/build/docker-compose.yml exec -T results-service php bin/console messenger:setup-transports",
             "docker compose -f tests/build/docker-compose.yml exec -T results-service php bin/console doctrine:migrations:migrate --no-interaction --allow-no-migration --all-or-nothing"
         ],
         "worker-manager-setup": [
